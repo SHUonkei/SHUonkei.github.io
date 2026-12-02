@@ -121,6 +121,7 @@ export const publicationData: Publication[] = [
       "HERON: Electrocardiogram Reconstruction from Photoplethysmography with Multimodal Conditioning",
     authors: "Shuitsu Koyama, Shuntaro Suzuki, Shunya Nagashima",
     paperUrl: "https://arxiv.org/abs/2612.00225",
+    imageUrl: "/images/heron.png",
   },
   {
     year: "2026",
@@ -131,6 +132,7 @@ export const publicationData: Publication[] = [
     authors:
       "Shuitsu Koyama, Hiroki Nishimaki, Koki Seno, Yusuke Takagi, Hina Kogure, Yuiga Wada, Shunya Nagashima",
     paperUrl: "https://arxiv.org/abs/2611.41822",
+    imageUrl: "/images/dahlia.png",
   },
   {
     year: "2026",
