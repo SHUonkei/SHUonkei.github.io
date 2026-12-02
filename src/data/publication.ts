@@ -117,6 +117,25 @@ export const publicationData: Publication[] = [
     year: "2026",
     conference: "arXiv",
     venueType: "preprint",
+    title:
+      "HERON: Electrocardiogram Reconstruction from Photoplethysmography with Multimodal Conditioning",
+    authors: "Shuitsu Koyama, Shuntaro Suzuki, Shunya Nagashima",
+    paperUrl: "https://arxiv.org/abs/2612.00225",
+  },
+  {
+    year: "2026",
+    conference: "arXiv",
+    venueType: "preprint",
+    title:
+      "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation",
+    authors:
+      "Shuitsu Koyama, Hiroki Nishimaki, Koki Seno, Yusuke Takagi, Hina Kogure, Yuiga Wada, Shunya Nagashima",
+    paperUrl: "https://arxiv.org/abs/2611.41822",
+  },
+  {
+    year: "2026",
+    conference: "arXiv",
+    venueType: "preprint",
     title: "MLLM-as-a-Judge Exhibits Model Preference Bias",
     authors: "Shuitsu Koyama, Yuiga Wada, Daichi Yashima, Komei Sugiura",
     paperUrl: "https://arxiv.org/abs/2604.11589",

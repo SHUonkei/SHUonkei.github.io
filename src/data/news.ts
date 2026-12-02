@@ -9,6 +9,12 @@ export const newsData: News[] = [
   // If you don't want to show news, just make the array empty.
   // NOTE: dates below are approximate — please verify/adjust.
   {
+    date: "November 2026",
+    title: "Two new preprints on arXiv",
+    description:
+      "Released two first-author preprints: \"Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation\" and \"HERON: Electrocardiogram Reconstruction from Photoplethysmography with Multimodal Conditioning\".",
+  },
+  {
     date: "September 2026",
     title: "Rigel selected for Oral Presentation at EMNLP 2026",
     description:
