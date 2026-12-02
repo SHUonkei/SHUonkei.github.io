@@ -23,6 +23,42 @@ function AuthorList({ authors }: { authors: string }) {
   );
 }
 
+// Highlight percentages (e.g. "2.6%") in red.
+function HighlightPercent({ text }: { text: string }) {
+  const parts = text.split(/(\d+(?:\.\d+)?%)/);
+  return (
+    <>
+      {parts.map((part, index) =>
+        index % 2 === 1 ? (
+          <span key={index} className="text-red-600 font-bold">
+            {part}
+          </span>
+        ) : (
+          <span key={index}>{part}</span>
+        ),
+      )}
+    </>
+  );
+}
+
+// Bold "Acceptance rate X%" and "h5-index N".
+function HighlightMetrics({ text }: { text: string }) {
+  const parts = text.split(/(Acceptance rate [\d.]+%|h5-index \d+)/);
+  return (
+    <>
+      {parts.map((part, index) =>
+        index % 2 === 1 ? (
+          <strong key={index} className="font-bold text-zinc-700">
+            {part}
+          </strong>
+        ) : (
+          <span key={index}>{part}</span>
+        ),
+      )}
+    </>
+  );
+}
+
 export function PublicationEntry({
   publication,
 }: {
@@ -61,7 +97,7 @@ export function PublicationEntry({
             <div className="group flex px-2 py-1 bg-gradient-to-r from-amber-50 to-rose-50 rounded-md items-center shadow border border-amber-100/50 relative overflow-hidden hover:rotate-1 transition-all duration-300">
               <div className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000 bg-gradient-to-r from-transparent via-white/90 to-transparent" />
               <p className="text-xs text-amber-700 font-medium relative">
-                {publication.award}
+                <HighlightPercent text={publication.award} />
               </p>
             </div>
           )}
@@ -69,7 +105,9 @@ export function PublicationEntry({
         <h3 className="text-md mb-1">{publication.title}</h3>
         <AuthorList authors={publication.authors} />
         {publication.tldr && (
-          <p className="text-xs text-zinc-500 mb-2">{publication.tldr}</p>
+          <p className="text-xs text-zinc-500 mb-2">
+            <HighlightMetrics text={publication.tldr} />
+          </p>
         )}
         {links.length > 0 && (
           <div className="flex flex-row flex-wrap items-center gap-2">
