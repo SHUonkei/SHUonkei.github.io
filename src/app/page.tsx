@@ -61,15 +61,15 @@ function sectionBody(section: Section): ReactNode {
             )}
           />
           <PublicationGroup
-            title="Domestic Conference"
-            publications={publicationData.filter(
-              (p) => p.venueType === "domestic",
-            )}
-          />
-          <PublicationGroup
             title="Preprint"
             publications={publicationData.filter(
               (p) => p.venueType === "preprint",
+            )}
+          />
+          <PublicationGroup
+            title="Domestic Conference"
+            publications={publicationData.filter(
+              (p) => p.venueType === "domestic",
             )}
           />
         </div>
