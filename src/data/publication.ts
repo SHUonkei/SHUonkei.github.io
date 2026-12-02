@@ -97,15 +97,6 @@ export const publicationData: Publication[] = [
     imageUrl: "/images/mllm.png",
   },
   {
-    year: "2025",
-    conference: "MIRU",
-    venueType: "domestic",
-    title: "MLLM-as-a-Judge は自己を選好する",
-    authors: "小山修生, 平野愼之助, 松田一起, 杉浦孔明",
-    imageUrl: "/images/miru2025.png",
-    tldr: "IS2-110",
-  },
-  {
     year: "2024",
     conference: "MIRU",
     venueType: "domestic",
